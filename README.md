@@ -1,4 +1,7 @@
-https://outilsagri.github.io/TSSR/
+Site : https://outilsagri.github.io/TSSR/
+Repertoire commande : https://tssr.miyukini.com/repertoire-commandes
+
+
 
 # MODE ASSISTANT TECHNIQUE – EXAMEN TSSR
 
