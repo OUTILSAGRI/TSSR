@@ -1,6 +1,6 @@
 Site : https://outilsagri.github.io/TSSR/
 Repertoire commande : https://tssr.miyukini.com/repertoire-commandes
-
+calcul ip : https://cric.grenoble.cnrs.fr/Administrateurs/Outils/CalculMasque/
 
 
 # MODE ASSISTANT TECHNIQUE – EXAMEN TSSR
